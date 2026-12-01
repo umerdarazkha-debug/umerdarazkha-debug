@@ -58,6 +58,7 @@ I'm a marketer in Islamabad with a background in SEO. I use Claude, ChatGPT, Gem
 
 ## Read
 
+- [Claude Install as App (2026): Build a Google Search Console SEO Desk That Lives in Your Menu Bar](https://x.com/umerdarazkha/status/2127657789489315889)
 - [Trendjacking Lessons From GTA 6 (2026): 170 Unofficial Brand Stunts, What Worked, and a 5 Question Test Before You Post](https://medium.com/@umer.does.ai/trendjacking-lessons-from-gta-6-2026-170-unofficial-brand-stunts-what-worked-and-a-5-question-733e682e5902)
 - [A Channel With 1,220 Subscribers Got 1.5 Million Views From One GTA 6 Short. What Marketers Should Copy](https://x.com/umerdarazkha/status/2124768635243975019)
 - [GTA 6 Made Over $1.5 Billion Before Launch and Said No to Every Brand Deal. Here Is the Playbook You Can Copy](https://x.com/umerdarazkha/status/2123287592968065480)
