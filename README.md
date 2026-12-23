@@ -75,6 +75,8 @@ I'm a marketer in Islamabad with a background in SEO. I use Claude, ChatGPT, Gem
 
 ## Find me
 
+**My site:** [Umer does AI](https://umerdarazkha-debug.github.io/). If you want to know what ChatGPT and Google say about your business, start with the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 [![YouTube](https://img.shields.io/badge/YouTube-@umerdoesai-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@umerdoesai)
 [![Instagram](https://img.shields.io/badge/Instagram-@umer.does.ai-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/umer.does.ai/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-umerdarazkha-0A66C2)](https://www.linkedin.com/in/umerdarazkha)
