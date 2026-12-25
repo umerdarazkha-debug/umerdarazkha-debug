@@ -2,7 +2,17 @@
 
 **AI that does real work. Not demos.**
 
-I'm a marketer in Islamabad with a background in SEO. I use Claude, ChatGPT, Gemini and AI agents for real marketing work every day, then I share what works: the prompts, the workflows, the tools and the honest results, including the parts that fail.
+I'm an SEO, AEO and GEO consultant in Islamabad. I've spent 10 years ranking sites on Google. Now I also get brands named by ChatGPT, Gemini and Perplexity.
+
+- **110M** organic clicks from Google, 5.74M of them in one year
+- **10+** sites taken to #1 on competitive keywords
+- **50+** websites on Google's first page
+
+## See my work
+
+**[AI Search Visibility Audit: Calendly](https://umerdarazkha-debug.github.io/sample-audit/)**. I asked 4 AI engines what scheduling tool to buy and saved 140 answers. 135 of them named Calendly, but only 71 linked to its site. The report shows where the links go missing and lists 10 fixes in order. They aren't my client. Answers were collected in the US on 24 December 2026.
+
+Want this for your business? [Get your own report](https://umerdarazkha-debug.github.io/#audit).
 
 
 ## What I'm building
@@ -58,7 +68,6 @@ I'm a marketer in Islamabad with a background in SEO. I use Claude, ChatGPT, Gem
 ## Watch
 
 - [I Tested 10 Analytics Tools. Only 1 Survived (2027)](https://youtu.be/vGoso3cH0SI)
-- [ContentStudio vs Hootsuite vs Buffer: Same Team, 14x the Price (2027 Honest Review)](https://www.youtube.com/watch?v=vTqdaWC_Emg)
 - More on [YouTube @umerdoesai](https://www.youtube.com/@umerdoesai)
 
 ## Read
@@ -70,7 +79,6 @@ I'm a marketer in Islamabad with a background in SEO. I use Claude, ChatGPT, Gem
 - [ChatGPT Wallet Explained (2026): How AI Agents Pay, and How to Get Your Store Ready](https://medium.com/@umer.does.ai/chatgpt-wallet-explained-2026-how-ai-agents-pay-and-how-to-get-your-store-ready-9bf55c653623)
 - [Google Swapped the AI Behind Search During a Core Update. Don't Trust Your November Numbers Yet](https://www.linkedin.com/pulse/google-swapped-ai-behind-search-during-core-update-dont-daraz-khan-57ief/)
 - [How Software Buyers Use AI to Choose Tools (2026): What 200 Buyers Did and How to Make the Shortlist](https://medium.com/@umer.does.ai/how-software-buyers-use-ai-to-choose-tools-2026-what-200-buyers-did-and-how-to-make-the-310a1ff46e20)
-- [How to Turn Your Changelog Into Social Posts With Cursor and ContentStudio](https://www.linkedin.com/pulse/how-turn-your-changelog-social-posts-cursor-umer-daraz-khan-rwqpf)
 - More on [Medium @umer.does.ai](https://medium.com/@umer.does.ai)
 
 ## Find me
