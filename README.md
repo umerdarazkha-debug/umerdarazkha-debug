@@ -12,6 +12,8 @@ I'm an SEO, AEO and GEO consultant in Islamabad. I've spent 10 years ranking sit
 
 **[AI Search Visibility Audit: Calendly](https://umerdarazkha-debug.github.io/sample-audit/)**. I asked 4 AI engines what scheduling tool to buy and saved 140 answers. 135 of them named Calendly, but only 71 linked to its site. The report shows where the links go missing and lists 10 fixes in order. They aren't my client. Answers were collected in the US on 24 December 2026.
 
+The counts for all 200 answers, and the script that adds them up, are in **[ai-search-case-studies](https://github.com/umerdarazkha-debug/ai-search-case-studies)**. The 140 above leave out questions that name the brand or ask only for open source tools.
+
 Want this for your business? [Get your own report](https://umerdarazkha-debug.github.io/#audit).
 
 
