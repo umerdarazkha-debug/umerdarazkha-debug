@@ -28,6 +28,7 @@ Want this for your business? [Get your own report](https://umerdarazkha-debug.gi
   - **[run-watchdog](https://github.com/umerdarazkha-debug/run-watchdog)**: catch scheduled jobs that say "success" but did nothing.
   - **[safe-install](https://github.com/umerdarazkha-debug/safe-install)**: check a skill's install scripts for risky code before you run them.
 - SEO and AI search
+  - **[ai-change-checker](https://github.com/umerdarazkha-debug/ai-change-checker)**: compare two AI visibility checks and see which changes are real and which are random.
   - **[traffic-drop-detective](https://github.com/umerdarazkha-debug/traffic-drop-detective)**: was it AI Overviews, a Google update, seasonality or your own site change?
   - **[hidden-ai-traffic](https://github.com/umerdarazkha-debug/hidden-ai-traffic)**: estimate the ChatGPT visits hiding in GA4 Direct traffic.
   - **[mentioned-not-cited](https://github.com/umerdarazkha-debug/mentioned-not-cited)**: prompts where AI names your brand but links to someone else.
