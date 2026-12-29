@@ -31,6 +31,7 @@ Want this for your business? [Get your own report](https://umerdarazkha-debug.gi
   - **[ai-change-checker](https://github.com/umerdarazkha-debug/ai-change-checker)**: compare two AI visibility checks and see which changes are real and which are random.
   - **[buyer-prompt-builder](https://github.com/umerdarazkha-debug/buyer-prompt-builder)**: turn searches, reviews and sales notes into questions to track in AI tools.
   - **[seo-forecast-ranges](https://github.com/umerdarazkha-debug/seo-forecast-ranges)**: a low, likely and high traffic forecast from your own Search Console data.
+  - **[no-js-page-check](https://github.com/umerdarazkha-debug/no-js-page-check)**: see the text, links and prices a page loses when a crawler doesn't run JavaScript.
   - **[traffic-drop-detective](https://github.com/umerdarazkha-debug/traffic-drop-detective)**: was it AI Overviews, a Google update, seasonality or your own site change?
   - **[hidden-ai-traffic](https://github.com/umerdarazkha-debug/hidden-ai-traffic)**: estimate the ChatGPT visits hiding in GA4 Direct traffic.
   - **[mentioned-not-cited](https://github.com/umerdarazkha-debug/mentioned-not-cited)**: prompts where AI names your brand but links to someone else.
